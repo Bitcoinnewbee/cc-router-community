@@ -1,0 +1,7 @@
+{
+  "repo": "underskyapp/ccr-provider-undersky",
+  "tags": ["provider:relay", "provider:aggregator"],
+  "versions": [
+    { "commit": "a0f30cb210678bce5ce13632155aed1d8fb5da34" }
+  ]
+}
