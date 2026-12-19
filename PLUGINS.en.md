@@ -3,7 +3,7 @@
 
 [中文](PLUGINS.md) · [English](PLUGINS.en.md) · [日本語](PLUGINS.ja.md)
 
-15 plugins so far, all installable from the **Plugins** page in cc-router. To make your own, see the [README](README.en.md).
+16 plugins so far, all installable from the **Plugins** page in cc-router. To make your own, see the [README](README.en.md).
 
 ## UI themes (1)
 
@@ -16,6 +16,12 @@
 | Plugin | Description | Author | Version | Updated |
 |---|---|---|---|---|
 | [**Sparrow Bakery**](https://github.com/finch-xu/cc-router/tree/45fae26d8c95ffb1267b4a6703fea71312e78179/examples/plugins/receipt-sparrow-bakery)<br>`receipt-sparrow-bakery` · [screenshots](media/receipt-sparrow-bakery/shot-1.png) | Fresh tokens, baked daily. Shows how to write a receipt plugin: loops, conditions, QR code, logo and built-in fonts. | cc-router | 1.0.2 | 2026-11-22 |
+
+## Providers (1)
+
+| Plugin | Description | Author | Version | Updated |
+|---|---|---|---|---|
+| [**UnderSky**](https://github.com/underskyapp/ccr-provider-undersky/tree/a0f30cb210678bce5ce13632155aed1d8fb5da34)<br>`undersky` | UnderSky API relay: one key for Gemini 4, DeepSeek V4.1 / Pro, Claude, GPT-6.2 and more over the Anthropic Messages API, pay as you go | underskyapp | 1.0.0 | 2026-12-19 |
 
 ## Pricing (1)
 

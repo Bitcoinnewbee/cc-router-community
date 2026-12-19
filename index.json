@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generatedAt": "2026-11-29T16:24:32.924Z",
+  "generatedAt": "2026-12-19T03:48:19.145Z",
   "plugins": [
     {
       "id": "sparrow-sun",
@@ -71,6 +71,34 @@
       },
       "addedAt": "2026-11-22T05:19:13.000Z",
       "updatedAt": "2026-11-22T05:44:23.000Z"
+    },
+    {
+      "id": "undersky",
+      "type": "provider",
+      "name": {
+        "zh": "UnderSky",
+        "en": "UnderSky"
+      },
+      "description": {
+        "zh": "UnderSky API 中转：一把 Key 调用 Gemini 4、DeepSeek V4.1 / Pro、Claude、GPT-6.2 等模型，Anthropic Messages 兼容，按量计费",
+        "en": "UnderSky API relay: one key for Gemini 4, DeepSeek V4.1 / Pro, Claude, GPT-6.2 and more over the Anthropic Messages API, pay as you go"
+      },
+      "author": "underskyapp",
+      "license": "MIT",
+      "homepage": "https://undersky.ai",
+      "repo": "underskyapp/ccr-provider-undersky",
+      "tags": [
+        "provider:relay",
+        "provider:aggregator"
+      ],
+      "screenshots": [],
+      "latest": {
+        "version": "1.0.0",
+        "commit": "a0f30cb210678bce5ce13632155aed1d8fb5da34",
+        "sha256": "a85a6b4c64ea16164370eb2996cb7b11bfc462148c599e66bc260bcd83e04724"
+      },
+      "addedAt": "2026-12-19T03:47:04.000Z",
+      "updatedAt": "2026-12-19T03:47:04.000Z"
     },
     {
       "id": "model-pricing",
